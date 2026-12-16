@@ -4,10 +4,10 @@ Build the Hearts of Iron IV mod for one route, from the player's own game files.
 Nothing from the vanilla tree is shipped: the gated copy of common/national_focus/germany.txt is written here, on the
 player's machine, from the file in their own install. Only the standard library is used.
 
-    build_mod(install_folder, user_folder, route, checks_module)  -> BuildResult
-    needs_rebuild(install_folder, user_folder, route)             -> bool  (route or the game's germany.txt changed)
+    build_mod(install_folder, user_folder, route, checks_module)
+    needs_rebuild(install_folder, user_folder, route)
 
-`checks_module` is the world's Checks module (CHECKS, ROUTE_PREREQUISITES).
+`checks_module` is the world's Checks module.
 `user_folder` is Documents/Paradox Interactive/Hearts of Iron IV.
 """
 import hashlib
