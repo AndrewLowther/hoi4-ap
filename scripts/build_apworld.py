@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build oddworld_exoddus.apworld from apworld/oddworld_exoddus.
+"""Build hoi4.apworld from apworld/hoi4.
 
 Usage: build_apworld.py [out_dir]       (default: build/)
 

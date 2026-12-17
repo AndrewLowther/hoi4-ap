@@ -8,7 +8,7 @@ rm -rf "$OUT"
 mkdir -p "$OUT"
 
 ( cd "$ROOT/apworld" && zip -q -r -X "$OUT/hoi4.apworld" hoi4 \
-    -x "*/__pycache__/*" "*.pyc" "test/*" "tools/*" )
+    -x "*/__pycache__/*" "*.pyc" "test/*" "hoi4/tools/*" )
 
 unzip -l "$OUT/hoi4.apworld" | grep -q "hoi4/archipelago.json"
 
