@@ -1,0 +1,10 @@
+[semantic_release]
+tag_format = "v{version}"
+allow_zero_version = true
+major_on_zero = false
+dist_glob_patterns = ["dist/*"]
+version_variables = [
+    "apworld/hoi4/archipelago.json:world_version",
+]
+upload_to_vcs_release = true
+build_command = "bash tools/build_release.sh"

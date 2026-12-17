@@ -10,7 +10,7 @@ import sys
 import zipfile
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apworld", "hoi4")
-SKIP_DIRS = {"__pycache__", "test"}
+SKIP_DIRS = {"__pycache__", "test", "tools"}
 
 def main(out_dir="build"):
     os.makedirs(out_dir, exist_ok=True)
